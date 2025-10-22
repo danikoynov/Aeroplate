@@ -1,0 +1,8 @@
+Sutherland viscosity behaves correctly 0 0
+Plate density matches ideal gas law 3 0.0114212
+Plate Test #1 3 0.00894853
+Plate Test A 6 0.00392197
+Plate Test B 6 0.00347573
+Plate Test C 4 0.0037671
+Plate Test D 1 0.0164878
+---

@@ -1,0 +1,83 @@
+Start testing: Oct 22 16:33 W. Europe Summer Time
+----------------------------------------------------------
+1/4 Testing: Plate Test A
+1/4 Test: Plate Test A
+Command: "C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests.exe" "Plate Test A"
+Directory: C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build
+"Plate Test A" start time: Oct 22 16:33 W. Europe Summer Time
+Output:
+----------------------------------------------------------
+Filters: "Plate Test A"
+Randomness seeded to: 3341501519
+===============================================================================
+All tests passed (7 assertions in 1 test case)
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Plate Test A" end time: Oct 22 16:33 W. Europe Summer Time
+"Plate Test A" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/4 Testing: Plate Test B
+2/4 Test: Plate Test B
+Command: "C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests.exe" "Plate Test B"
+Directory: C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build
+"Plate Test B" start time: Oct 22 16:33 W. Europe Summer Time
+Output:
+----------------------------------------------------------
+Filters: "Plate Test B"
+Randomness seeded to: 3619838846
+===============================================================================
+All tests passed (7 assertions in 1 test case)
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Plate Test B" end time: Oct 22 16:33 W. Europe Summer Time
+"Plate Test B" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/4 Testing: Plate Test C
+3/4 Test: Plate Test C
+Command: "C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests.exe" "Plate Test C"
+Directory: C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build
+"Plate Test C" start time: Oct 22 16:33 W. Europe Summer Time
+Output:
+----------------------------------------------------------
+Filters: "Plate Test C"
+Randomness seeded to: 4249806330
+===============================================================================
+All tests passed (7 assertions in 1 test case)
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Plate Test C" end time: Oct 22 16:33 W. Europe Summer Time
+"Plate Test C" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/4 Testing: Plate Test D
+4/4 Test: Plate Test D
+Command: "C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests.exe" "Plate Test D"
+Directory: C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build
+"Plate Test D" start time: Oct 22 16:33 W. Europe Summer Time
+Output:
+----------------------------------------------------------
+Filters: "Plate Test D"
+Randomness seeded to: 3870977596
+===============================================================================
+All tests passed (7 assertions in 1 test case)
+
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"Plate Test D" end time: Oct 22 16:33 W. Europe Summer Time
+"Plate Test D" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 22 16:33 W. Europe Summer Time

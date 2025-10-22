@@ -1,0 +1,5 @@
+if(EXISTS "C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests-b12d07c_tests.cmake")
+  include("C:/Users/Daniel/Desktop/Quant Dev Projects/Projects/AeroPlate/build/aeroplate_tests-b12d07c_tests.cmake")
+else()
+  add_test(aeroplate_tests_NOT_BUILT-b12d07c aeroplate_tests_NOT_BUILT-b12d07c)
+endif()
